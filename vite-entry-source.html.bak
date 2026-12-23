@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Fire India – Rewards Redemption (Demo)</title>
+    <style>
+      html, body { margin: 0; background: #000; }
+      #fallback {
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+      }
+      #fallback .card {
+        max-width: 430px;
+        text-align: center;
+        color: #fff;
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.55;
+      }
+      #fallback .card b { color: #ff9505; }
+      #fallback .card code {
+        display: inline-block;
+        margin-top: 8px;
+        padding: 6px 12px;
+        border-radius: 6px;
+        background: #1c1e23;
+        color: #ffd9a0;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Shown only if this source file is opened directly (file://) without a dev server.
+         The app removes it as soon as it mounts. For a double-click-ready page, open standalone.html instead. -->
+    <div id="fallback">
+      <div class="card">
+        <p><b>This is the source entry file</b> — it needs the Vite dev server or a build to run.</p>
+        <p>To just view the site, open <b>standalone.html</b> in this folder (works by double-click, no server needed), or run:</p>
+        <code>npm install &amp;&amp; npm run dev</code>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
