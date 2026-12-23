@@ -1,2 +1,0 @@
-# ffigarena.com
-schooler
